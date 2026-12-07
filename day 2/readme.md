@@ -21,7 +21,9 @@
 
 ### Done when
 - [ ] The application starts without errors.
+
 - [ ] All three endpoints return the expected responses.
+
 - [ ] I can explain how Spring routes a request to a controller method.
 
 ### Optional challenge
